@@ -32,5 +32,5 @@
 * Writing down the next action
 
 ### Fixing the issues
-* We need to solve the issues  https://github.com/leo-project/notes/issues
+* We need to solve [the issues which is related to the benchmark](https://github.com/leo-project/leofs/issues)
 * After fixing all of the issues, benchmarking it and sharing the result
